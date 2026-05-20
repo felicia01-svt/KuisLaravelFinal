@@ -1,6 +1,6 @@
 <x-layout>
 
-    <div class="container py-5">
+    <div class="container py-5" style="background:#f8fafc;border-radius:30px;">
 
         {{-- =========================
              TOP HEADER
@@ -23,7 +23,7 @@
                     <div>
 
                         <h2 class="fw-bold mb-1"
-                            style="color:#0f172a;">
+                            style="font-size:38px;letter-spacing:-1px;color:#111827;">
 
                             Data Fakultas Universitas
 
@@ -45,7 +45,7 @@
             <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
 
                 <a href="/fakultas/create"
-                   class="btn px-4 py-3 rounded-4 fw-semibold text-white shadow"
+                   class="btn px-5 py-3 rounded-pill fw-bold text-white shadow-lg"
                    style="background:linear-gradient(135deg,#2563eb,#38bdf8);">
 
                     + Tambah Fakultas
@@ -109,7 +109,7 @@
         {{-- =========================
              TABLE SECTION
         ========================== --}}
-        <div class="card border-0 rounded-5 shadow-lg overflow-hidden">
+       <div class="card border-0 rounded-5 shadow-lg overflow-hidden" style="backdrop-filter: blur(10px);">
 
             {{-- TABLE HEADER --}}
             <div class="p-4 text-white"
@@ -143,7 +143,7 @@
             {{-- TABLE --}}
             <div class="table-responsive">
 
-                <table class="table align-middle mb-0">
+                <table class="table table-hover align-middle mb-0">
 
                     <thead style="background:#f8fafc;">
 
@@ -173,7 +173,7 @@
 
                         @forelse ($fakultas as $item)
 
-                            <tr style="border-bottom:1px solid #f1f5f9;">
+                            <tr style="border-bottom:1px solid #f1f5f9;transition:0.3s;">
 
                                 {{-- NUMBER --}}
                                 <td class="px-4">
